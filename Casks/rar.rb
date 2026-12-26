@@ -1,9 +1,8 @@
 cask "rar" do
   arch arm: "arm", intel: "x64"
 
-  version "7.23"
-  sha256 arm:   "68b393c000758d477fde43c955ff7542f12f76f3f5e87cdda923152fc791bd4d",
-         intel: "da1fb3c3d7748136c9b369b683d574b372cb1ed049a634a81f85d93918346d8f"
+  version "7.30"
+  sha256 arm:   "c13cb0b0c28c20c2665183641cb98e603208f4ed0bce25eadaffa757ef4c2a49"
 
   url "https://www.rarlab.com/rar/rarmacos-#{arch}-#{version.no_dots}.tar.gz"
   name "RAR Archiver"

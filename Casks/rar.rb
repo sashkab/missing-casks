@@ -1,5 +1,5 @@
 cask "rar" do
-  arch arm: "arm", intel: "x64"
+  arch arm: "arm64"
 
   version "7.30"
   sha256 arm:   "c13cb0b0c28c20c2665183641cb98e603208f4ed0bce25eadaffa757ef4c2a49"
